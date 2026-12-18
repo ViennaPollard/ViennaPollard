@@ -1,16 +1,25 @@
-## Hi there 👋
+# Morning, I'm ViennaPollard 🐛
 
-<!--
-**ViennaPollard/ViennaPollard** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software architect. There is no place like ~.
 
-Here are some ideas to get you started:
+> Hi all, I'm a CS student. Exploring Julia. Kotlin tinkerer. 🙌
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** `Rust & Linux` · `Python & pandas` · `Julia` · `Rust` · `Scala` · `Perl` · `C++ & Python`
+
+### Currently
+
+- 🧪 Exploring open source
+- 📚 Learning JavaScript and JavaScript
+- 🔨 Building a parser for an obscure format
+
+### Things I'm into
+
+- APIs
+- type systems
+
+### Beyond code
+
+- Never far from martial arts
+- Usually outside when the weather cooperates
+
+_Thanks for reading — feel free to look around._
